@@ -1,54 +1,43 @@
-# 👋 Hi, I'm Hiwa 
+<img src="assets/hiwa-kilim.svg" alt="The name Hiwa woven into a Kurdish kilim" width="100%">
 
-A **Kurdish Software Developer** blending creativity with scalable engineering. Currently building the future at a leading startup in Iraq.
+# I build the parts that can't be wrong
 
-- 🔭 **Focus:** Robust applications & Distributed Systems.
-- 🦀 **Current Obsession:** Mastering **Rust** and systems programming.
-- 🎨 **Fun Fact:** I treat my code like art—clean, intentional, and evolving.
+Money, orders and security. I'm Hiwa, a backend and systems engineer in Erbil, Kurdistan.
 
----
+## My level
 
-### 🛠️ My Tech Stack
+**I own whole systems.** I take one from an empty folder to production: the design, the database, the code, the tests, the release, and the problems that come after it.
 
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Backend** | ![NodeJS](https://img.shields.io/badge/-NodeJS-339933?style=flat-square&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-K8s-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) |
-| **Databases** | ![Postgres](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| What I'm trusted with | What I've done |
+|:--|:--|
+| **Money** | Double-entry ledgers, wallets, payment gateways and refunds |
+| **Things that fail** | Several outside suppliers behind one system, with automatic failover and safe retries |
+| **Security** | Attack detection and account protection, running in front of a production API |
+| **Speed** | About 28,000 fully inspected requests a second on 4 shared CPUs |
+| **Running untrusted code** | Programs written by strangers, run in a sandbox and scored against the clock |
+| **People's screens** | Web and mobile, in English, Arabic and Kurdish, including right-to-left |
 
----
+## How I work
 
-### 📈 GitHub Ecosystem
+**I start with what can go wrong.** Two clicks at once, a lost connection, a supplier that never answers. The design comes from those cases, and the normal case follows.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=heewadev&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=heewadev&theme=transparent&hide_border=true&layout=compact" width="48%" />
-</p>
+**I treat "unknown" and "failed" as different things.** When an answer is unclear, I hold the order, find out, and then act. Guessing is how people get charged twice.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=heewadev&theme=react-dark&bg_color=0D1117&hide_border=true&line=61dafb&color=61dafb" width="100%" alt="Contribution Graph" />
-</p>
+**I let the database protect the data.** Constraints, locks and unique keys still work on the day the code has a bug.
 
----
+**I keep parts separate.** Each one has a single door, so it can change without breaking the others.
 
-### 🏆 Recognitions & Stats
+**I prove it, then I say it.** I break my own rules on purpose to see if a test notices. I measure before I claim, and I publish the bad numbers too.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=heewadev&theme=radical&no-frame=true&column=4" alt="Trophies" />
-</p>
+**I write down why.** The next person should know the reason for a decision, not only the result.
 
----
+## What I use
 
-### 🌐 Connect with Me
-<p align="left">
-<a href="https://www.linkedin.com/in/hiwa-sadraldeen/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/heewadev"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://twitter.com/heewa_tech"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-</p>
+- **Every day:** TypeScript, NestJS, PostgreSQL
+- **When speed or safety matters:** Rust
+- **For the screens:** React, Next.js, Tailwind CSS
+- **Also:** Kotlin, Redis, Docker, GitHub Actions
 
-<br />
+## Say hello
 
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=heewadev&icon=0&color=0" alt="Visitors" />
-</p>
+If you have a system that can't be wrong, find me on [LinkedIn](https://www.linkedin.com/in/hiwa-sadraldeen/).
