@@ -1,7 +1,7 @@
 Hey, I'm Hiwa, a developer from Erbil, Kurdistan.
 
-I mostly do backend. TypeScript, NestJS and Postgres on a normal day, Rust when I get the excuse. I can do the frontend too, usually in React.
+I started out fixing printers and CCTV cameras. These days I mostly do backend, with TypeScript, NestJS and Postgres. I've also done frontend, led a few projects, and worked in production support, which is where you find out what code is really like.
 
-A lot of what I build has to do with payments, so I worry about things like someone pressing the button twice. I usually work on the whole thing, from the database to the deploy, and if it breaks at night that's on me too.
+Lately I'm spending a lot of time with Rust. If something is slow I want to know exactly why, and I'd rather measure it than guess.
 
-Say hi on [LinkedIn](https://www.linkedin.com/in/hiwa-sadraldeen/).
+I speak Kurdish, Arabic and English. Say hi on [LinkedIn](https://www.linkedin.com/in/hiwa-sadraldeen/).
