@@ -1,35 +1,19 @@
-<img src="assets/kilim.svg" alt="" width="100%">
+# Hiwa
 
-<br>
+**Software Engineer, Backend and Systems**
 
-### Hiwa
+I take ownership of systems end to end, from the architecture and data model to the implementation and everything that follows. I expect my work to stay correct under load and under failure, and to make sense to the engineer who inherits it.
 
-Backend and systems engineer
+I question a design before I build it. A new service, queue or abstraction has to solve a problem that exists, and it has to justify its cost in latency, memory and complexity. I decide with measurements, and I change my position when the numbers disagree with me.
 
-I design, build and run systems where a wrong answer costs someone money. These are the kinds of problems I work on.
+I need to understand what happens underneath: what the database locks, what the runtime allocates, where the time goes. That is what led me to Rust and systems programming, and it shapes the way I write TypeScript.
 
-#### The payment timed out. Did it go through?
+I am direct about trade-offs and about what I don't know yet. When something I built is wrong, I say so, find the cause and fix it.
 
-Retry, and you may charge twice. Refund, and you may give money away. So "unknown" is a state of its own: the order is held, every attempt carries an idempotency key, and reconciliation settles it later against the other side's records. The ledger is double-entry, and Postgres enforces that it balances, so a bug in the application can't quietly break it.
+---
 
-#### Blocking attacks without blocking customers
+**Focus**&nbsp;&nbsp; Backend architecture, distributed systems, database engineering, performance, application security
 
-I'm building a gateway in Rust that inspects every request: about 28,000 a second on four shared cores, with a p99 around 4 ms. The hard part is being right. When I first ran it against a million recorded legitimate requests, it blocked 3.17% of them. Three days later it was 0.475%, measured on the half I hadn't tuned on.
+**Stack**&nbsp;&nbsp; TypeScript, Node.js, NestJS, Rust, PostgreSQL, Redis, Docker
 
-Live traffic then found what the tests hadn't. It flagged another server's webhook, because the scoring assumed every client was a browser, and a client that only ever writes looked like a bot. I reproduced it, fixed the model, and watched eight days of live traffic before closing it. It still only logs its decisions. It has to earn the right to block.
-
-#### Changing a table while people are using it
-
-Indexes are built concurrently. New constraints go in unvalidated and are checked afterwards, so writes don't queue behind a migration.
-
-#### Tools
-
-<samp>TypeScript &nbsp; Node.js &nbsp; NestJS &nbsp; Rust &nbsp; Postgres &nbsp; Redis &nbsp; Docker</samp>
-
-<br>
-
-[LinkedIn](https://www.linkedin.com/in/hiwa-sadraldeen/)
-
-<br>
-
-<img src="assets/kilim.svg" alt="" width="100%">
+**Contact**&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/hiwa-sadraldeen/)
