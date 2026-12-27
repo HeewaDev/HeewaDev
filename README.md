@@ -4,25 +4,25 @@
 
 ### Hiwa
 
-Backend developer
+Backend and systems engineer
 
-I work on production systems where the payments and the data have to be right. I design them, build them and keep them running, from the database and the services to the deploys. I've also led projects and made the technical decisions on them.
+I design, build and run production systems where the money and the data have to be right. I've also led projects and made the technical decisions on them.
 
-#### What I work on
+#### Money and consistency
 
-Most of it is backend work around money: wallets, ledgers, payments, refunds, and the integrations with outside APIs that come with them. That means a lot of time on transactions, locking, retries and background jobs, because the same request can arrive twice and the other side doesn't always answer.
+Double-entry ledgers, wallets, payments and refunds. The hard part is keeping them correct under concurrency and failure: duplicate requests, two transactions racing for the same balance, a process that dies halfway, or a payment whose result nobody knows yet. I solve that with locking, idempotency, database constraints and reconciliation.
 
-I also do API security, such as sign-in, permissions, rate limiting and blocking bots and attacks. That's where I use Rust the most, since it has to check every request without slowing anything down.
+#### Performance and security
 
-When there's a frontend, I build that too. Usually it's dashboards and customer apps in React, in English, Arabic and Kurdish.
+I write network services in Rust that sit in front of an API and inspect every request, at tens of thousands of requests a second. The work is HTTP parsing, attack detection, behavioural analysis and protection against slow connections, all without adding latency people would notice.
 
-#### In production
+#### Production
 
-I've done production support, so I'm used to reading logs, tracking a problem down to one query, and fixing data carefully while people are using the system. It changed how I write code. I think about migrations, logging and how to undo a release before I ship it.
+Tracing an incident from the logs to the query that caused it, repairing live data, and shipping schema changes without stopping the system. I profile before I optimise, and that includes what the monitoring itself costs.
 
 #### Tools
 
-<samp>TypeScript &nbsp; NestJS &nbsp; Postgres &nbsp; Rust &nbsp; React &nbsp; Next.js &nbsp; Redis &nbsp; Docker</samp>
+<samp>TypeScript &nbsp; Node.js &nbsp; NestJS &nbsp; Rust &nbsp; Postgres &nbsp; Redis &nbsp; Docker</samp>
 
 <br>
 
